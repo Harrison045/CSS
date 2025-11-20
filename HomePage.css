@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.hero-section {
+  background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b02336520c/67bb466f616ced24c20a085a_bienesHero-p-1600.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 95vh;
+  margin: 15px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.navbar-container {
+  padding: 0px 25px;
+  padding-top: 15px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2f3f4;
+  height: 60px;
+  border-radius: 30px;
+  padding-left: 30px;
+  padding-right: 8px;
+  position: fixed;
+  /* cursor: pointer; */
+}
+
+#nav-links {
+  display: flex;
+  gap: 50px;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+#nav-links a {
+  text-decoration: none;
+  color: black;
+}
+#nav-cta {
+  background-color: black;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#nav-cta:hover {
+  background-color: white;
+  color: black;
+}
+
+.hero-content {
+  display: flex;
+  color: white;
+  align-items: end;
+  justify-content: space-between;
+  height: 75vh;
+  width: 100%;
+}
+#hero-content-left {
+  width: 30%;
+  padding-left: 90px;
+}
+#hero-content-left h2 {
+  font-size: 40px;
+  font-weight: 400;
+}
+#hero-content-left h4 {
+  padding-bottom: 20px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+#hero-content-right {
+  display: flex;
+  justify-content: space-evenly;
+  width: 60%;
+}
+
+#hero-content-right h1 {
+  padding-bottom: 20px;
+}
